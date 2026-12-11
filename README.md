@@ -1,8 +1,4 @@
-# Day Brannan
-
-**IT support portfolio**
-
-I’m studying Computer Information Systems and building hands-on experience with Windows, Linux, and networking. These case studies show what I set up and how I troubleshot it.
+Hello, and welcome to my portfolio! I’m studying Computer Information Systems and building hands-on experience with Windows, Linux, networking, server management, programming, and more! These projects display my technical abilities as well as my troubleshooting process.
 
 **Featured lab** · [Active Directory enterprise lab](#active-directory-enterprise-lab)
 
