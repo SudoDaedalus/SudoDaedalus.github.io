@@ -2,6 +2,13 @@ Hello, and welcome to my portfolio! I’m studying Computer Information Systems 
 
 **Featured lab** · [Active Directory enterprise lab](#active-directory-enterprise-lab)
 
+## Network Topology
+<p align="center">
+  <img src="../images/HomelabNetworkTopologyDec2026.png"
+       alt="Homelab Network Topology"
+       width="75%">
+</p>
+
 ## Projects
 
 | Case study | Category |
