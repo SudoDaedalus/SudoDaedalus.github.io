@@ -20,6 +20,7 @@ Hello, and welcome to my portfolio! I’m studying Computer Information Systems 
 | [Pi-hole DNS filtering](#pi-hole-dns-filtering) | Container & DNS / Network Management |
 
 ### Active Directory enterprise lab
+
 *Windows & Central User Management*
 
 Built a simulated enterprise environment in virtual machines to get hands-on with Active Directory.
