@@ -4,7 +4,7 @@ Hello, and welcome to my portfolio! I’m studying Computer Information Systems 
 
 ## Network Topology
 <p align="center">
-  <img src="../images/HomelabNetworkTopologyDec2026.png"
+  <img src="./Images/HomelabNetworkTopologyDec2026.png"
        alt="Homelab Network Topology"
        width="75%">
 </p>
