@@ -11,18 +11,16 @@ Hello, and welcome to my portfolio! I’m studying Computer Information Systems 
 
 ## Projects
 
-| Case study | Category |
+| Project | Category |
 | --- | --- |
-| [Active Directory enterprise lab](#active-directory-enterprise-lab) | Windows & identity |
-| [Ubuntu home server](#ubuntu-home-server) | Linux & containers |
-| [Jellyfin storage and media troubleshooting](#jellyfin-storage-and-media-troubleshooting) | Linux & containers |
-| [Immich photo library](#immich-photo-library) | Linux & containers |
-| [Pi-hole DNS filtering](#pi-hole-dns-filtering) | Networking |
-| [Windows container environment](#-windows-container-environment) | Windows & identity |
+| [Active Directory Enterprise Lab](#active-directory-enterprise-lab) | Windows & Central User Management |
+| [Ubuntu home server](#ubuntu-home-server) | Linux & Container / Network Management |
+| [Jellyfin storage and media troubleshooting](#jellyfin-storage-and-media-troubleshooting) | Linux & Server / Network Management |
+| [Immich photo library](#immich-photo-library) | Linux & Storage / Server Management |
+| [Pi-hole DNS filtering](#pi-hole-dns-filtering) | Container & DNS / Network Management |
 
 ### Active Directory enterprise lab
-
-*Windows & identity*
+*Windows & Central User Management*
 
 Built a simulated enterprise environment in virtual machines to get hands-on with Active Directory.
 
@@ -35,17 +33,14 @@ Practice working with an enterprise directory in a lab environment.
 Used virtual machines to simulate an enterprise system and worked with Active Directory inside the lab.
 
 **Outcome & verification**  
-Built the simulated environment and gained hands-on Active Directory experience. This was a personal lab, not a production network.
-
-[Back to projects](#projects)
+Built the simulated environment and gained hands-on Active Directory experience. This was a personal lab utilized for gaining experience utilizing enterprise level operations and procedures.
 
 ### Ubuntu home server
-
-*Linux & containers*
+*Linux & Container / Network Management*
 
 Repurposed an Acer laptop as a home server and set up a Docker environment for self-hosted applications.
 
-**Tools** · Ubuntu Server, XFCE, LightDM, Docker, CasaOS, Portainer
+**Tools** · Ubuntu Server, XFCE, Docker, CasaOS, Portainer
 
 **Goal**  
 Run self-hosted services on a dedicated machine rather than on my daily-use Windows PC.
@@ -59,15 +54,14 @@ Used APOLLO to host working services including Jellyfin and Immich.
 [Back to projects](#projects)
 
 ### Jellyfin storage and media troubleshooting
-
-*Linux & containers*
+*Linux & Server / Network Management*
 
 Set up a containerized media server and traced how files get from an external SSD into Jellyfin’s libraries.
 
 **Tools** · Jellyfin, Docker, Ubuntu, fstab, External SSD
 
 **Goal**  
-Serve movies and TV from an external SSD on APOLLO.
+Obtain the ability to burn purchased CDs and serve media from an external SSD on a personal localized server after
 
 **What I did**  
 Set up a persistent mount for the SSD and separate movie and TV libraries. During troubleshooting, I checked the host mount, Docker volume mapping, and the paths Jellyfin was configured to read.
@@ -78,8 +72,7 @@ Got Jellyfin running on APOLLO with media stored on the external SSD.
 [Back to projects](#projects)
 
 ### Immich photo library
-
-*Linux & containers*
+*Linux & Storage / Server Management*
 
 Installed and got a self-hosted Immich photo library working on APOLLO.
 
@@ -97,8 +90,7 @@ Got Immich working in the homelab. I don’t claim a backup restore test or ongo
 [Back to projects](#projects)
 
 ### Pi-hole DNS filtering
-
-*Networking*
+*Container & DNS / Network Management*
 
 Set up network DNS filtering and troubleshot client behavior and router configuration.
 
@@ -112,25 +104,6 @@ Worked through Compose configuration and Pi-hole administration, including a per
 
 **Outcome & verification**  
 Got Pi-hole working on the home network and gained practice separating DNS filtering behavior from broader connectivity issues.
-
-[Back to projects](#projects)
-
-### Windows container environment
-
-*Windows & identity*
-
-Set up Docker Desktop and WSL on my Windows 11 workstation and investigated resource usage.
-
-**Tools** · Windows 11, Docker Desktop, WSL, Task Manager
-
-**Goal**  
-Run containers on my Windows workstation and understand the footprint of the Linux environment.
-
-**What I did**  
-Used Docker Desktop with WSL and investigated why the VmmemWSL process continued to use memory.
-
-**Outcome & verification**  
-Ran a Windows-based container environment. The resource investigation is separate from the completed setup.
 
 [Back to projects](#projects)
 
