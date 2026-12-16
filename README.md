@@ -89,6 +89,10 @@ Repurposed an Acer laptop, APOLLO, as a dedicated home server for self-hosted ap
 
 **Outcome and verification:** Hosted working services on APOLLO, including Jellyfin and Immich.
 
+<p align="center">
+  <img src="./Images/CasaOS.png" alt="CasaOS" width="90%">
+</p>
+
 [Back to projects](#projects)
 
 ---
