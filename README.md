@@ -46,6 +46,7 @@ Utilizing virtual machines and a PowerShell Script, I was able to generate 1000+
 Built the simulated environment and gained hands-on Active Directory experience. This was a personal lab utilized for gaining experience utilizing enterprise level operations and procedures.
 
 **Difficulties Encountered**
+
 Troubleshooted Windows Server 2022 installation when confronted with an error message. 
 - Reviewed error logs by entering a command into the CMD          
   - “notepad C:\Windows\Panther\setuperr.log”
