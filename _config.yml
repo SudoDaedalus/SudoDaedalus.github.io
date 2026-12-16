@@ -1,3 +1,5 @@
-title: Day Brannan | IT Portfolio
+title: "Day Brannan | IT Portfolio"
+description: "Hands-on projects in system administration, networking, virtualization, and IT troubleshooting."
+theme: jekyll-theme-cayman
 show_downloads: false
-theme: jekyll-theme-modernist
+markdown: kramdown
