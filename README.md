@@ -164,7 +164,3 @@ Brief project overview.
 
 ---
 -->
-What I observed or tested to confirm the result.
-
-[Back to projects](#projects)
--->
