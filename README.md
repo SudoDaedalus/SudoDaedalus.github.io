@@ -24,16 +24,38 @@ Hello, and welcome to my portfolio! I’m studying Computer Information Systems 
 
 Built a simulated enterprise environment in virtual machines to get hands-on with Active Directory.
 
+<p align="center">
+  <img src="./Images/ActiveDirectoryConfig.png"
+       alt="Active Directory Configuration"
+       width="75%">
+
 **Tools** · Active Directory, Virtual machines
 
 **Goal**  
 Practice working with an enterprise directory in a lab environment.
 
 **What I did**  
-Used virtual machines to simulate an enterprise system and worked with Active Directory inside the lab.
+Utilizing virtual machines and a PowerShell Script, I was able to generate 1000+ users into the Active Directory system, allowing me to simulate an actual enterprise system and troubleshoot problems myself.
+
+<p align="center">
+  <img src="./Images/PowershellScript.png"
+       alt="Powershell Script"
+       width="75%">
 
 **Outcome & verification**  
 Built the simulated environment and gained hands-on Active Directory experience. This was a personal lab utilized for gaining experience utilizing enterprise level operations and procedures.
+
+**Difficulties Encountered**
+Troubleshooted Windows Server 2022 installation when confronted with an error message. 
+- Reviewed error logs by entering a command into the CMD          
+  - “notepad C:\Windows\Panther\setuperr.log”
+- Discovered Oracle VirtualBox’s Unattended Installation feature is incompatible with the installation instructions I provided
+- Removed the VM from the VM Manager, and started a clean manual installation of Windows Server 2022 which worked perfectly.
+
+<p align="center">
+  <img src="./Images/ErrorCodeWindowsServer.png"
+       alt="Windows Server Error Code"
+       width="75%">
 
 ### Ubuntu home server
 *Linux & Container / Network Management*
