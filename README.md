@@ -47,10 +47,6 @@ Built a simulated enterprise environment in virtual machines to gain practical e
   <img src="./Images/PowershellScript.jpg" alt="PowerShell user provisioning script" width="90%">
 </p>
 
-<p align="center">
-  <img src="./Images/DHCPConfig.jpg" alt="DHCP Configuration" width="90%">
-</p>
-
 ### Lab Topology
 
 <p align="center">
@@ -74,6 +70,10 @@ The logs pointed to unattended installation and disk provisioning issues. I reso
 ### Outcome and Verification
 
 Built the simulated environment and gained hands-on experience with domain controller configuration, virtualization, Active Directory, DNS, DHCP and Group Policy.
+
+<p align="center">
+  <img src="./Images/DHCPConfig.jpg" alt="DHCP Configuration" width="90%">
+</p>
 
 [Back to projects](#projects)
 
