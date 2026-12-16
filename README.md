@@ -44,7 +44,7 @@ Built a simulated enterprise environment in virtual machines to gain practical e
 </p>
 
 <p align="center">
-  <img src="./Images/PowershellScript.png" alt="PowerShell user provisioning script" width="90%">
+  <img src="./Images/PowershellScript.jpg" alt="PowerShell user provisioning script" width="90%">
 </p>
 
 ### Lab Topology
