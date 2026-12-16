@@ -23,7 +23,6 @@ Hello, and welcome to my portfolio! I’m studying Computer Information Systems 
 *Windows & Central User Management*
 
 Built a simulated enterprise environment in virtual machines to get hands-on with Active Directory.
-
 <p align="center">
   <img src="./Images/ActiveDirectoryConfig.png"
        alt="Active Directory Configuration"
@@ -36,7 +35,6 @@ Practice working with an enterprise directory in a lab environment.
 
 **What I did**  
 Utilizing virtual machines and a PowerShell Script, I was able to generate 1000+ users into the Active Directory system, allowing me to simulate an actual enterprise system and troubleshoot problems myself.
-
 <p align="center">
   <img src="./Images/PowershellScript.png"
        alt="Powershell Script"
@@ -45,8 +43,13 @@ Utilizing virtual machines and a PowerShell Script, I was able to generate 1000+
 **Outcome & verification**  
 Built the simulated environment and gained hands-on Active Directory experience. This was a personal lab utilized for gaining experience utilizing enterprise level operations and procedures.
 
-**Difficulties Encountered**
+**Simulated Network Topology**
+<p align="center">
+  <img src="./Images/.png"
+       alt="Powershell Script"
+       width="75%">
 
+**Difficulties Encountered**  
 Troubleshooted Windows Server 2022 installation when confronted with an error message. 
 - Reviewed error logs by entering a command into the CMD          
   - “notepad C:\Windows\Panther\setuperr.log”
