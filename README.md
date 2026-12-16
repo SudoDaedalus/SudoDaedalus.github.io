@@ -45,8 +45,8 @@ Built the simulated environment and gained hands-on Active Directory experience.
 
 **Simulated Network Topology**
 <p align="center">
-  <img src="./Images/.png"
-       alt="Powershell Script"
+  <img src="./Images/Active Directory Homelab Topology.png"
+       alt="Active Directory Homelab Topology"
        width="75%">
 
 **Difficulties Encountered**  
