@@ -28,20 +28,29 @@ Built a simulated enterprise environment in virtual machines to get hands-on wit
        alt="Active Directory Configuration"
        width="75%">
 
-**Tools** · Active Directory, Virtual machines
+**Tools** · Active Directory, Oracle VirtualBox, Powershell
 
 **Goal**  
-Practice working with an enterprise directory in a lab environment.
+- Deploy and administer an Active Directory domain.
+- Manage users, security groups, and organizational units.
+- Implement Group Policy and centralized security controls.
+- Configure DNS, DHCP, and network file sharing.
+- Practice domain enrollment and workstation administration.
+- Simulate and resolve common enterprise IT support incidents.
+- Develop PowerShell administration and automation skills.
+
 
 **What I did**  
-Utilizing virtual machines and a PowerShell Script, I was able to generate 1000+ users into the Active Directory system, allowing me to simulate an actual enterprise system and troubleshoot problems myself.
+- Setup Windows Server 2022 and Windows 11 Enterprise Edition into Oracle VirtualBox to practice configuring an enterprise network & create troubleshooting problems I can solve.
+- Generated 1000+ users into the Active Directory system, allowing me to simulate an actual enterprise system and troubleshoot problems myself.
 <p align="center">
   <img src="./Images/PowershellScript.png"
        alt="Powershell Script"
        width="75%">
 
 **Outcome & verification**  
-Built the simulated environment and gained hands-on Active Directory experience. This was a personal lab utilized for gaining experience utilizing enterprise level operations and procedures.
+- Built the simulated environment and gained hands-on Active Directory experience.
+- Learned domain controller setup, active directory setup, how to utilize VMs, DHCP / DNS configuration, group policy implementation, & more.
 
 **Simulated Network Topology**
 <p align="center">
