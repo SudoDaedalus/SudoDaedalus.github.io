@@ -40,11 +40,15 @@ Built a simulated enterprise environment in virtual machines to gain practical e
 - Generated over 1,000 Active Directory users using PowerShell to create a realistic environment for administration practice.
 
 <p align="center">
-  <img src="./Images/ActiveDirectoryConfig.png" alt="Active Directory configuration" width="90%">
+  <img src="./Images/ActiveDirectoryConfig.jpg" alt="Active Directory configuration" width="90%">
 </p>
 
 <p align="center">
   <img src="./Images/PowershellScript.jpg" alt="PowerShell user provisioning script" width="90%">
+</p>
+
+<p align="center">
+  <img src="./Images/DHCPConfig.jpg" alt="DHCP Configuration" width="90%">
 </p>
 
 ### Lab Topology
