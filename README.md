@@ -145,12 +145,7 @@ Configured network-level DNS filtering and investigated connectivity and client 
 
 [Back to projects](#projects)
 
----
-
 <!--
-PROJECT TEMPLATE
-Copy this section outside the comment and add a matching link to the Projects table.
-
 ## Project Title
 
 *Technical category*
